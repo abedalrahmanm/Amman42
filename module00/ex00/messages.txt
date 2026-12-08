@@ -1,0 +1,23 @@
+MASSAGE 1
+- Tool used: chatgpt 
+- Original prompt:write me an email for my boss 
+- Result:start asking me some qustions to figure out what the email about and its style 
+- Improved prompt:Iam a project manager at lumio, a compony making lamps and light fittings, I am in charge of launching one of our lamps proudcts, but now nothing goes well as planned so i want you to write me an email for my nmanger Marek tell him about the situation, keep the email tone professional 
+- Result:write the email dirctly, followed the instructions, situation explaind to the boss 
+- what made the difference: give him a context and the goal, constraints and a format 
+
+MESSAGE 2
+- Tool used: chatgpt 
+- Original prompt: dinner idea 
+- Result:My pick for tonight: creamy garlic chicken pasta, ready in about 25 minutes.
+- Improved prompt:We are a family of four, including two children, the youngest of whom is six years old. My friend Sam is coming over for dinner in three days. She is allergic to nuts, so I would like you to suggest a list of dinner ideas that are nut-free and suitable for both adults and children.
+- Result:Give me a list of 10 dinner ideas. Each meal  suitable for five people, including children, and could be prepared without peanuts or tree nuts.Also, recommended a complete dinner menu that includes a starter, a main course, side dishes, a dessert, and drinks. the menu is family-friendly and suitable for my friend Sam and who has a nut allergy.
+- What made the difference:I told them how many people would be attending the dinner and specified the number of adults and children. I also mentioned that one of us is allergic to nuts.
+
+MESSAGE 3
+- Tool used:chatgpt
+- Original prompt:explain pensions
+- Result:A pension is a regular payment that a person receives after retiring from work. Its main purpose is to provide financial security when someone is no longer earning a salary.
+- Improved prompt:Explain pensions in simple terms to a six-year-old child who is asking why their grandmother no longer works.
+- Result:Give me a simple explanation with easy-to-understand examples, without using numbers or calculations.
+- What made the difference:I told them who was asking and why.

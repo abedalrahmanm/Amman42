@@ -1,0 +1,98 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The tenancy agreement requires a three-month notice period
+under Article 6.1.
+
+This is consistent with Article L-212 of the Housing Code,
+except where the tenant qualifies for a reduced notice period.
+
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: Yes, subject to eligibility.
+- Reduced notice period: One month.
+
+- Reason(s):
+  • The flat is located in a high-demand rental area.
+  • The tenant gets their first job.
+  • The tenant is relocated by their employer.
+  • The tenant loses their job.
+  • The tenant finds a new job after losing one.
+  • The tenant has a medical condition that justifies moving,
+    certified by a doctor.
+  • The tenant receives a galactic solidarity allowance.
+
+  The high-demand rental areas are:
+  • Light City (Ursa Minor Beta).
+  • Port Brasta (Ursa Minor Beta).
+  • Han Wavel (Han Wavel system).
+  • Administrative capital of the Vogsphere.
+
+- Article(s) of the Housing Code:
+
+  Article L-213 — Reduced notice:
+
+  "The notice period is reduced to one month in the
+  following cases:"
+
+  "A tenant who claims a reduced notice period must state
+  the reason in their notice letter and provide proof of
+  it when sending the letter.
+  Otherwise, the three-month notice period applies."
+
+  Article L-210 also establishes that the mandatory
+  provisions of the Housing Code cannot be overridden
+  by a tenancy agreement to the tenant's detriment.
+
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: Today, 8 December 2026.
+- Estimated receipt by the landlord: In 2–3 days
+  (assumed postal delivery time).
+- Estimated receipt date: 10–11 December 2026.
+- Earliest possible departure: 10–11 January 2027,
+  if eligible for the reduced notice period.
+- Planned moving date: 12 January 2027.
+- Compatible with the move in 5 weeks: Yes, provided
+  eligibility is established and the letter is received
+  no later than 12 December 2026.
+
+- Explanation:
+
+  Under Article L-214, the notice period begins on the
+  date the landlord receives the letter, not the date
+  it is sent.
+
+  Under Article L-215, the tenant only owes rent and
+  charges for the duration of the notice period, unless
+  a new tenant occupies the property earlier with the
+  landlord's agreement.
+
+  To avoid postal delays, the tenant may deliver the
+  notice by hand today against a signed receipt.
+
+  In that case, the earliest termination date would be
+  8 January 2027, if the reduced notice period applies.
+
+  If the tenant does not qualify for reduced notice,
+  the standard three-month notice period applies,
+  unless an earlier termination is agreed or a new
+  tenant occupies the property with the landlord's consent.
+
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says                              | Housing Code article that forbids it |
+|------------------------|-------------------------------------------|--------------------------------------|
+| Article 4.1            | Mandatory payment by direct debit         | Article L-220(a)                     |
+| Article 4.2            | 10% late-payment penalty per week         | Article L-220(b)                     |
+| Article 7.3            | Mandatory insurance with VOGON INSURANCE  | Article L-220(d)                     |
+| Article 7.5            | Complete prohibition of keeping pets      | Article L-220(c)                     |
+
+Under Article L-220, these clauses are deemed unwritten
+and have no legal effect. The remaining provisions of
+the tenancy agreement continue to apply.
+
+The prohibition of pets may only apply to species
+classified as dangerous.
