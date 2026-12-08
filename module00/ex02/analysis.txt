@@ -1,98 +1,29 @@
 1. NOTICE PERIOD IN THE LEASE
 
-The tenancy agreement requires a three-month notice period
-under Article 6.1.
-
-This is consistent with Article L-212 of the Housing Code,
-except where the tenant qualifies for a reduced notice period.
-
+Article 6.1 requires three months' notice. Article L-212 of the Housing Code establishes this as the standard period, subject to Article L-213. Article L-210 makes the Code mandatory.
 
 2. REDUCED NOTICE PERIOD
-
-- Possible: Yes, subject to eligibility.
-- Reduced notice period: One month.
-
-- Reason(s):
-  • The flat is located in a high-demand rental area.
-  • The tenant gets their first job.
-  • The tenant is relocated by their employer.
-  • The tenant loses their job.
-  • The tenant finds a new job after losing one.
-  • The tenant has a medical condition that justifies moving,
-    certified by a doctor.
-  • The tenant receives a galactic solidarity allowance.
-
-  The high-demand rental areas are:
-  • Light City (Ursa Minor Beta).
-  • Port Brasta (Ursa Minor Beta).
-  • Han Wavel (Han Wavel system).
-  • Administrative capital of the Vogsphere.
-
+- Possible: yes
+- Reason(s): Lumio is relocating its headquarters to Magrathea and the tenant is following the employer. This qualifies as employer relocation if supported by an employer certificate. Light City (Ursa Minor Beta) is also listed as a high-demand rental area, assuming the flat is located there (the address field is blank).
 - Article(s) of the Housing Code:
-
-  Article L-213 — Reduced notice:
-
-  "The notice period is reduced to one month in the
-  following cases:"
-
-  "A tenant who claims a reduced notice period must state
-  the reason in their notice letter and provide proof of
-  it when sending the letter.
-  Otherwise, the three-month notice period applies."
-
-  Article L-210 also establishes that the mandatory
-  provisions of the Housing Code cannot be overridden
-  by a tenancy agreement to the tenant's detriment.
-
+  Article L-213: "The notice period is reduced to one month in the following cases:"
+  1° "the home is located in a high-demand rental area, as listed in the appendix to this title;"
+  2° "the tenant gets a first job, is relocated by their employer, loses their job, or finds a new job after losing one;"
+  Article L-213 requires the reason to be stated and proof supplied when sending the letter; otherwise three months applies.
 
 3. EARLIEST DEPARTURE
-
-- Letter sent: Today, 8 December 2026.
-- Estimated receipt by the landlord: In 2–3 days
-  (assumed postal delivery time).
-- Estimated receipt date: 10–11 December 2026.
-- Earliest possible departure: 10–11 January 2027,
-  if eligible for the reduced notice period.
-- Planned moving date: 12 January 2027.
-- Compatible with the move in 5 weeks: Yes, provided
-  eligibility is established and the letter is received
-  no later than 12 December 2026.
-
-- Explanation:
-
-  Under Article L-214, the notice period begins on the
-  date the landlord receives the letter, not the date
-  it is sent.
-
-  Under Article L-215, the tenant only owes rent and
-  charges for the duration of the notice period, unless
-  a new tenant occupies the property earlier with the
-  landlord's agreement.
-
-  To avoid postal delays, the tenant may deliver the
-  notice by hand today against a signed receipt.
-
-  In that case, the earliest termination date would be
-  8 January 2027, if the reduced notice period applies.
-
-  If the tenant does not qualify for reduced notice,
-  the standard three-month notice period applies,
-  unless an earlier termination is agreed or a new
-  tenant occupies the property with the landlord's consent.
-
+- Letter sent: today (8 December 2026)
+- Estimated receipt by the landlord: in 3 days (11 December 2026; assumed postal delivery time)
+- Earliest possible departure: in 34 days (11 January 2027), assuming receipt on 11 December and valid proof supplied.
+- Compatible with the move in 5 weeks: yes
+- Explanation: Article L-214 starts the notice period on receipt, not dispatch. Article L-215 requires rent and charges only for the notice period, unless an agreed new tenant occupies the home earlier. The planned move is 12 January 2027, so the estimated notice expiry is one day earlier. Delivery by 12 December is necessary to meet that date. Hand delivery against a signed receipt today, if feasible, would allow expiry on 8 January 2027. Actual postal delivery is not guaranteed. The dates use today's real-world calendar because no current Galactic year is supplied.
 
 4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Rent must be paid exclusively by direct debit. | L-220(a) |
+| Article 4.2 | Late payment incurs a penalty of 10% of rent per week. | L-220(b) |
+| Article 7.3 | Insurance must be purchased exclusively from VOGON INSURANCE. | L-220(d) |
+| Article 7.5 | All pets are forbidden. | L-220(c), except dangerous species |
 
-| Lease clause (article) | What it says                              | Housing Code article that forbids it |
-|------------------------|-------------------------------------------|--------------------------------------|
-| Article 4.1            | Mandatory payment by direct debit         | Article L-220(a)                     |
-| Article 4.2            | 10% late-payment penalty per week         | Article L-220(b)                     |
-| Article 7.3            | Mandatory insurance with VOGON INSURANCE  | Article L-220(d)                     |
-| Article 7.5            | Complete prohibition of keeping pets      | Article L-220(c)                     |
-
-Under Article L-220, these clauses are deemed unwritten
-and have no legal effect. The remaining provisions of
-the tenancy agreement continue to apply.
-
-The prohibition of pets may only apply to species
-classified as dangerous.
+Under Article L-220, these clauses are deemed unwritten and have no effect; the rest of the lease remains valid. Article VIII does not require the tenant to pay for the inventory, so no violation of L-220(e) is established.
