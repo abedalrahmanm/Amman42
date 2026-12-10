@@ -1,0 +1,21 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Arrange a call with Helena to address her concerns. | You | Within the next 3 days |
+| Communicate the proposed delivery of 1,500 units for launch and 300 additional units one week later. | You | During the client call |
+| Prepare and send the AUBE status update to Marek. | You | In 2 days, before 9 AM |
+| Complete and send the matt brass renders. | Sofia | In 3 days |
+| Confirm the final quantities with Helena. | You / Helena | Before the transport booking deadline |
+| Confirm the additional 300 globes with Kofi, if accepted. | You / Thomas | Before the transport booking deadline |
+| Confirm the exact number of glass globes to Aiko. | You / Thomas | In 4 days |
+| Secure the transport booking for the glass globes. | Aiko | In 4 days |
+| Produce the 3 matt brass prototypes. | Thomas | In 9 days |
+| Clarify the packaging deadline and approval process. | You | As soon as possible |
+| Communicate the packaging requirements to Sofia. | You | As soon as confirmed |
+| Update the packaging with the new logo and brand guidelines. | Sofia | To be confirmed |
+| Obtain packaging approval, if required. | You / Helena | Before printing |
+| Deliver the initial 1,500 glass globes. | Kofi | In 21 days |
+| Deliver the additional 300 glass globes, if confirmed. | Kofi | In 28 days |
+| Assemble the initial 1,500 lamps. | Thomas | Within 14 days of receiving the globes |
+| Transport the initial 1,500 lamps to the client's warehouses. | Aiko | Before the launch in 42 days |
+| Assemble the additional 300 lamps, if confirmed. | Thomas | Before the additional delivery |
+| Deliver the additional 300 lamps, if confirmed. | Thomas / Aiko | One week after the launch |
