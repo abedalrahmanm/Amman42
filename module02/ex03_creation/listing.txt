@@ -1,0 +1,11 @@
+ITEM 1: A Table for Two That Fits Four
+- Description: This drop-leaf kitchen table seats four with both sides up. The hinges work smoothly, and there's a faint mug ring on top.
+- Price: 35 credits
+
+ITEM 2: A Little Library for Little Readers
+- Description: Low wooden bookcase with two shelves that children can reach. It's sturdy, with a few sticker marks on one side.
+- Price: 15 credits
+
+ITEM 3: Brighten Up Your Reading Corner
+- Description: Yellow floor lamp with an adjustable head and a foot switch. Both work well. The shade has a small dent at the back.
+- Price: 12 credits
